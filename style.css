@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #050507;
+  color: #ffffff;
+  font-family: 'Consolas', 'Courier New', monospace;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+canvas {
+  display: block;
+}
+
+.controls {
+  position: fixed;
+  bottom: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+  opacity: 0.35;
+  transition: opacity 0.25s ease;
+}
+
+.controls:hover {
+  opacity: 1;
+}
+
+.controls button,
+.controls .file-label {
+  background: rgba(20, 20, 28, 0.85);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.controls button:hover,
+.controls .file-label:hover {
+  background: rgba(50, 50, 70, 0.95);
+  border-color: rgba(255, 255, 255, 0.5);
+}
